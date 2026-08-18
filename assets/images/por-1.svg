@@ -1,0 +1,18 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0c0c10"/>
+      <stop offset="1" stop-color="#26262e"/>
+    </linearGradient>
+    <radialGradient id="spot">
+      <stop offset="0" stop-color="#ffe6c4" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#ffe6c4" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <path d="M320 0 L360 0 L300 600 L240 600 Z" fill="url(#spot)"/>
+  <path d="M280 600 C320 460 300 420 350 380 C330 380 320 400 300 440 C290 470 240 520 200 600 Z" fill="#050508"/>
+  <path d="M330 300 C300 260 300 210 340 190 C370 170 400 190 400 220 C400 250 370 290 340 300 Z" fill="#050508"/>
+  <path d="M330 260 C330 250 340 245 348 250" stroke="#0a0a12" stroke-width="3" fill="none"/>
+  <text x="400" y="545" font-family="Georgia, serif" font-size="32" fill="#c9a25f" text-anchor="middle">Wajah Lirih</text>
+</svg>

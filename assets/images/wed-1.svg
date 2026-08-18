@@ -1,0 +1,21 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6efdf"/>
+      <stop offset="1" stop-color="#e3cd9f"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <path d="M200 560 C180 380 300 200 400 180 C500 200 620 380 600 560 Z" fill="none" stroke="#b58b4e" stroke-width="10" opacity="0.7"/>
+  <path d="M200 560 C180 380 300 200 400 180 C500 200 620 380 600 560 Z" fill="none" stroke="#e7d4a8" stroke-width="3" opacity="0.9" transform="translate(0,10)"/>
+  <circle cx="400" cy="340" r="52" fill="none" stroke="#b58b4e" stroke-width="9"/>
+  <circle cx="388" cy="332" r="38" fill="none" stroke="#c79a52" stroke-width="7"/>
+  <path d="M400 288 C398 260 390 250 370 250" stroke="#c79a52" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <path d="M700 120 q-10 10 -22 0 q10 -14 22 0" fill="none" stroke="#b58b4e" stroke-width="4"/>
+  <path d="M700 120 q-10 10 -22 0 q10 -14 22 0" fill="none" stroke="#b58b4e" stroke-width="4"/>
+  <circle cx="80" cy="520" r="22" fill="#e8b3b3"/>
+  <circle cx="96" cy="500" r="18" fill="#f0c9c9"/>
+  <circle cx="700" cy="500" r="22" fill="#e8b3b3"/>
+  <circle cx="684" cy="478" r="18" fill="#f0c9c9"/>
+  <text x="400" y="480" font-family="Georgia, serif" font-size="46" fill="#8a6a33" text-anchor="middle" font-style="italic">I Do</text>
+</svg>

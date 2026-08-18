@@ -1,0 +1,22 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a2413"/>
+      <stop offset="1" stop-color="#170e06"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#ffd9a0" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#ffd9a0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="330" cy="230" r="150" fill="url(#glow)"/>
+  <path d="M220 600 C260 420 300 300 360 230 C380 210 420 210 440 230 L440 600 Z" fill="#120a04"/>
+  <path d="M350 220 C330 190 340 150 380 140 C410 132 440 155 435 185 C430 215 380 240 350 220 Z" fill="#120a04"/>
+  <circle cx="392" cy="196" r="26" fill="#fff" opacity="0.12"/>
+  <circle cx="392" cy="196" r="14" fill="#20150b"/>
+  <circle cx="392" cy="196" r="7" fill="#ffd27a"/>
+  <circle cx="392" cy="196" r="3" fill="#1a1008"/>
+  <path d="M358 186 C365 170 380 160 395 160" stroke="#120a04" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <text x="400" y="545" font-family="Georgia, serif" font-size="32" fill="#c9a25f" text-anchor="middle">Mata Mempelai</text>
+</svg>

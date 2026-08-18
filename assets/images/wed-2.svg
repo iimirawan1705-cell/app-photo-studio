@@ -1,0 +1,25 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7a1f1a"/>
+      <stop offset="1" stop-color="#3d120f"/>
+    </linearGradient>
+    <pattern id="batik" width="90" height="90" patternUnits="userSpaceOnUse">
+      <path d="M45 0 L90 45 L45 90 L0 45 Z" fill="none" stroke="#ffffff" stroke-opacity="0.07" stroke-width="2"/>
+      <circle cx="45" cy="45" r="6" fill="#ffffff" fill-opacity="0.05"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect width="800" height="600" fill="url(#batik)"/>
+  <ellipse cx="330" cy="430" rx="30" ry="50" fill="#1a0a08"/>
+  <ellipse cx="420" cy="430" rx="30" ry="52" fill="#1a0a08"/>
+  <circle cx="330" cy="374" r="14" fill="#1a0a08"/>
+  <circle cx="420" cy="369" r="14" fill="#1a0a08"/>
+  <rect x="120" y="380" width="16" height="40" fill="#f2b56b"/>
+  <path d="M128 380 C122 350 128 330 138 320 C148 330 154 350 148 380 Z" fill="#ffb84d" opacity="0.95"/>
+  <ellipse cx="128" cy="320" rx="6" ry="3" fill="#ffdd8a" opacity="0.8"/>
+  <rect x="660" y="380" width="16" height="40" fill="#f2b56b"/>
+  <path d="M668 380 C662 350 668 330 678 320 C688 330 694 350 688 380 Z" fill="#ffb84d" opacity="0.95"/>
+  <ellipse cx="668" cy="320" rx="6" ry="3" fill="#ffdd8a" opacity="0.8"/>
+  <text x="400" y="230" font-family="Georgia, serif" font-size="44" fill="#f3d9a4" text-anchor="middle">Tradisi Cinta</text>
+</svg>

@@ -1,0 +1,21 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#232352"/>
+      <stop offset="0.55" stop-color="#b56576"/>
+      <stop offset="1" stop-color="#f2b880"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#sky)"/>
+  <circle cx="80" cy="90" r="3" fill="#ffffff" opacity="0.8"/>
+  <circle cx="180" cy="60" r="2" fill="#ffffff" opacity="0.7"/>
+  <circle cx="640" cy="70" r="2.5" fill="#ffffff" opacity="0.7"/>
+  <circle cx="700" cy="130" r="2" fill="#ffffff" opacity="0.6"/>
+  <circle cx="400" cy="370" r="135" fill="#ffe3ad" opacity="0.95"/>
+  <path d="M0 430 L220 380 L380 440 L560 360 L800 420 L800 600 L0 600 Z" fill="#3d2b4d"/>
+  <path d="M0 500 L240 440 L470 505 L660 440 L800 490 L800 600 L0 600 Z" fill="#241a30"/>
+  <ellipse cx="350" cy="430" rx="28" ry="46" fill="#140d20"/>
+  <ellipse cx="430" cy="430" rx="28" ry="48" fill="#140d20"/>
+  <circle cx="350" cy="380" r="13" fill="#140d20"/>
+  <circle cx="430" cy="375" r="13" fill="#140d20"/>
+</svg>
